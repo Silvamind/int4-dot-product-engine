@@ -1,0 +1,26 @@
+Post-layout power by group
+==========================
+Synopsys PrimeTime | Average power in watts
+Report excerpt. The clock network includes register clock pin internal power.
+
+  Attributes
+  ----------
+      i  -  Including register clock pin internal power
+      u  -  User defined power group
+
+                        Internal  Switching  Leakage    Total
+Power Group             Power     Power      Power      Power   (     %)  Attrs
+--------------------------------------------------------------------------------
+clock_network           9.274e-05 2.009e-05 3.844e-07 1.132e-04 (26.01%)  i
+register                4.203e-05 1.257e-05 6.218e-07 5.523e-05 (12.69%)
+combinational           1.304e-04 1.358e-04 6.211e-07 2.668e-04 (61.30%)
+sequential                 0.0000    0.0000    0.0000    0.0000 ( 0.00%)
+memory                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)
+io_pad                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)
+black_box                  0.0000    0.0000    0.0000    0.0000 ( 0.00%)
+
+  Net Switching Power  = 1.685e-04   (38.70%)
+  Cell Internal Power  = 2.652e-04   (60.92%)
+  Cell Leakage Power   = 1.627e-06   ( 0.37%)
+                         ---------
+Total Power            = 4.353e-04  (100.00%)

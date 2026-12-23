@@ -1,0 +1,5 @@
+target_utilization_pct,core_area_um2,setup_wns_ns,power_mw,evaluation_metric_uj_um2
+65,810.3,0.663,0.4233,10.98
+70,752.9,0.684,0.4146,9.99
+75,702.2,0.673,0.4181,9.40
+80,659.2,0.628,0.4353,9.19

@@ -1,0 +1,91 @@
+Clock tree synthesis summary
+============================
+Cadence Innovus | Selected clock tree statistics
+Report excerpts include aggregate counts, physical metrics and clock tree checks.
+
+Clock DAG stats:
+================
+
+-------------------------------------------------------
+Cell type                 Count    Area     Capacitance
+-------------------------------------------------------
+Buffers                     0      0.000       0.000
+Inverters                   8      2.696       0.023
+Integrated Clock Gates      2      2.022       0.003
+Discrete Clock Gates        0      0.000       0.000
+Clock Logic                 0      0.000       0.000
+All                        10      4.717       0.026
+-------------------------------------------------------
+
+Clock DAG sink counts:
+======================
+
+-------------------------
+Sink type           Count
+-------------------------
+Regular              326
+Enable Latch           0
+Load Capacitance       0
+Antenna Diode          0
+Node Sink              0
+Total                326
+-------------------------
+
+Clock DAG net violations:
+=========================
+
+None
+
+Physical metrics across all clock trees:
+========================================
+
+-----------------------------------------------------------------------
+Metric                               Minimum  Average  Maximum  Std.dev
+-----------------------------------------------------------------------
+Source-sink routed net length (um)    1.547    12.249   24.708    7.393
+Source-sink manhattan distance (um)   0.834    10.568   18.092    6.096
+Source-sink resistance (Ohm)         34.821   162.260  387.710  115.062
+-----------------------------------------------------------------------
+
+Count of violations across all clock trees:
+===========================================
+
+---------------------------------------------------------------------------------------
+Clock Tree  # Max capacitance  # Max resistance  # Max length  # Max fanout  # Slew
+Name        violations         violations        violations    violations    violations
+---------------------------------------------------------------------------------------
+clk                 0                 0               0             0            0
+---------------------------------------------------------------------------------------
+Total               0                 0               0             0            0
+---------------------------------------------------------------------------------------
+
+Note the above table per clock tree is based on CCOpt clock tree view. The violations are counted across half corners.
+
+Clock Tree Gating Structure (Logical):
+
+# Full cycle clock gates   : 2
+Minimum clock gating depth : 1
+Maximum clock gating depth : 1
+Clock gate area (um^2)     : 2.022
+
+Clock Tree Buffering Structure (Logical):
+
+# Buffers             : 0
+# Inverters           : 8
+  Total               : 8
+Minimum depth         : 3
+Maximum depth         : 5
+Buffering area (um^2) : 2.696
+
+Clock Tree Level Structure (Logical):
+
+-----------------------------------------------------------------
+Level  Full   Posedge  Negedge  Memory  Enable  Non enable  Other
+       Cycle  Flops    Flops    Clock   Latch   Latch       Sinks
+                                Pins    Sinks   Sinks
+-----------------------------------------------------------------
+root     2       30       0       0       0         0         0
+  1      0      296       0       0       0         0         0
+-----------------------------------------------------------------
+Total    2      326       0       0       0         0         0
+-----------------------------------------------------------------
